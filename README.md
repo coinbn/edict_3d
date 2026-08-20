@@ -1,3 +1,5 @@
+
+
 # Edict - 三省六部 AI Agent 协作平台
 
 <p align="center">
@@ -400,6 +402,7 @@ Content-Type: application/json
 
 {
   "task": "开发用户登录功能",
+  "priority": "中",          // 可选
   "creator": "太子",
   "imageData": "data:image/png;base64,..."  // 可选
 }
